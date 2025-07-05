@@ -1,4 +1,9 @@
 Welcome to the 29 wiki!
+
+
+**DAY-1 & 2**
+
+
 sudo su
 password (root @kali)-[/home/tenet]
 ls (does least out the folder)
@@ -16,7 +21,6 @@ cd.. (are help for jump to previous directory/folder)
 ls -a: Display hiddden files. Hidden files starts with a period(.) at the beginning.
 ls -l: Displays permission to files and directories also displays otheradditional information. including owner name,group,file size. and the time of last modification.
 ls -la: Displays permissions to files and directories,including hidden files.This is a combination of the other two options. 
-
 
 
 
@@ -62,6 +66,7 @@ docker run -p 5000:5000 flask-app
 
 **GIT**
    Git it is a free and open-source distributed version control system used for tracking changes in source code during software development.it allows developers to collaborate on projects,manage different versions of their code and easily revert to previous states. Git is the most popular version control system and is considered the standard of software development. 
+
 
 
 
