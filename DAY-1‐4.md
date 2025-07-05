@@ -104,6 +104,17 @@ CONTAINER: A container is a lightweight, portable, and isolated environment that
 
 HYPERVISOR A hypervisor (also called a Virtual Machine Monitor or VMM) is a software layer that enables the creation and management of Virtual Machines (VMs) by allocating physical resources to each VM.
 
+
+
+
+
+
+
+
+**DAY-4**
+
+
+
 SPLINTER CODE name: Super-Linter
 
 on: push
