@@ -4,6 +4,7 @@ Welcome to the 29 wiki!
 **DAY-1 & 2**
 
 
+
 sudo su
 password (root @kali)-[/home/tenet]
 ls (does least out the folder)
@@ -70,7 +71,11 @@ docker run -p 5000:5000 flask-app
 
 
 
+
+
 **DAY-3**
+
+
 
 
 code
