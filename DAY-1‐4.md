@@ -63,6 +63,11 @@ docker run -p 5000:5000 flask-app
 **GIT**
    Git it is a free and open-source distributed version control system used for tracking changes in source code during software development.it allows developers to collaborate on projects,manage different versions of their code and easily revert to previous states. Git is the most popular version control system and is considered the standard of software development. 
 
+
+
+**DAY-3**
+
+
 code
 1) mkdir gitdemo
 2) cd gitdemo
