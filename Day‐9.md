@@ -67,6 +67,8 @@ Django==2.2.10  # Vulnerable to XSS and SQL injection
 
 
 
+
+
 **create new repository:**
 
 
@@ -86,7 +88,7 @@ Django==2.2.10  # Vulnerable to XSS and SQL injection
 
 
 
-1 .github/workflows/codeql-analysis.yml
+**1 .github/workflows/codeql-analysis.yml**
 
 
 name: "CodeQL"
@@ -132,7 +134,7 @@ jobs:
 
 
 
-2 crypto_script.py
+**2 crypto_script.py**
 
 from cryptography.fernet import Fernet
 
@@ -192,7 +194,7 @@ Standard alert severity level: any
 
 
 
-3 flawed.py:
+**3 flawed.py:**
 
 from Crypto.Cipher import AES
 import hashlib
@@ -230,6 +232,14 @@ if _name_ == "_main_":
 
     decrypted = decrypt_message(encrypted)
     print("Decrypted:", decrypted)
+
+
+
+
+
+
+
+
 
 
 
